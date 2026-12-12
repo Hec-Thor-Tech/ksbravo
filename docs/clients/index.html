@@ -150,7 +150,9 @@ async function refresh(){
  try{
  const r=await fetch(endpoint+(art.length?'':'?art=1'),{method:'POST',cache:'no-store',credentials:'omit',redirect:'error',headers:{Authorization:'Bearer '+session}})
  if(session!==token)return
- if([401,403].includes(r.status)){clearSession('Access denied. Sign in with the Google account linked to your packs.');return}
+ if(r.status===503){clearSession('Google verification is temporarily unavailable. Please try again shortly.');return}
+ if(r.status===401){clearSession('Could not verify your Google session. Please sign in again.');return}
+ if(r.status===403){clearSession('Access denied. Sign in with the Google account linked to your packs.');return}
  if(!r.ok)throw Error()
  const d=await r.json()
  if(session!==token)return
