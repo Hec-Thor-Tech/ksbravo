@@ -12,6 +12,7 @@ A small family studio. We model, rig, animate and compile characters for Source 
 
 <a class="ks-btn" href="commissions/">Commissions</a>
 <a class="ks-btn ghost" href="work/">See our work</a>
+<a class="ks-btn ghost" href="/clients/">Client gallery</a>
 </div>
 <img class="ks-hero-art" src="img/mascota-500.webp" srcset="img/mascota-500.webp 500w, img/mascota.webp 900w" sizes="(max-width: 599px) 160px, 250px" width="900" height="901" fetchpriority="high" alt="KSBravo mascot at a computer">
 </div>

@@ -12,6 +12,7 @@ Un pequeño estudio familiar. Modelamos, riggeamos, animamos y compilamos person
 
 <a class="ks-btn" href="../es/commissions/">Encargos</a>
 <a class="ks-btn ghost" href="../es/work/">Ver trabajos</a>
+<a class="ks-btn ghost" href="/clients/">Mis encargos</a>
 </div>
 <img class="ks-hero-art" src="../img/mascota-500.webp" srcset="../img/mascota-500.webp 500w, ../img/mascota.webp 900w" sizes="(max-width: 599px) 160px, 250px" width="900" height="901" fetchpriority="high" alt="Mascota de KSBravo frente a una computadora">
 </div>
