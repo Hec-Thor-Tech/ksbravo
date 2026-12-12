@@ -9,11 +9,22 @@ html{background:#0e0d14}.ks-bg{position:fixed;inset:-100px;z-index:-1;overflow:h
 @media(max-width:599px){.ks-bg-capa:nth-child(1){background-image:url(https://ks-bravo.com/img/bg0-m.webp)}.ks-bg-capa:nth-child(2){background-image:url(https://ks-bravo.com/img/bg1-m.webp)}.ks-bg-capa:nth-child(3){background-image:url(https://ks-bravo.com/img/bg2-m.webp)}.ks-bg-capa:nth-child(4){background-image:url(https://ks-bravo.com/img/bg3-m.webp)} }
 .tag,li.done:before{color:#ff783f}section b{color:#ff6a33}h1{font-weight:800}button:hover,summary:hover{color:#ff814d}#sync.off:before{background:#aaa}
 [hidden]{display:none!important}#gate{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;min-height:70vh;gap:32px}#gate h1{margin:16px 0}#gate p{max-width:390px;margin-bottom:26px;line-height:1.65}#gate img{position:static;object-fit:contain;width:100%;height:auto;max-width:450px}#gate small{display:block;max-width:380px;margin-top:24px}#google{min-height:44px}#message{color:#ffab85;margin-top:16px}#logout{width:auto;padding:8px 14px;border:1px solid #777;border-radius:12px;font-size:14px}#google div{max-width:100%}#gate a{text-decoration:underline} @media(max-width:850px){#gate{display:flex;flex-direction:column;align-items:start;justify-content:center;padding:36px 0}#gate img{width:65%;align-self:center;order:-1;max-height:200px}#gate h1{font-size:42px}}
-</style><div class="ks-bg" aria-hidden="true"><div class="ks-bg-capa"></div><div class="ks-bg-capa"></div><div class="ks-bg-capa"></div><div class="ks-bg-capa"></div><div class="veil"></div></div><script defer src="https://ks-bravo.com/javascripts/parallax.js"></script>
+#dashboard h1{font-size:clamp(36px,5vw,58px)}.tools,.row,.groupTitle{display:flex;align-items:center;gap:12px}.tools{margin:0 0 26px;flex-wrap:wrap}.tools input{flex:1;min-width:180px}input,select,dialog,#dashboard button,.back,dialog button{font:inherit;color:white;background:#1b1b22;border:1px solid #45434c;border-radius:11px;padding:12px 16px}#dashboard button,.back,dialog button{width:auto;justify-content:center;font-size:15px;font-weight:600}.back{margin-top:26px}#dashboard .primary,dialog .primary{background:#ff5a1f;color:#170c05;border:1px solid #ff5a1f}#dashboard button:hover,dialog button:hover,.back:hover{border-color:#ff946c;filter:brightness(1.12)}.groupTitle{margin:26px 0 10px;font-size:21px;font-weight:bold;overflow-wrap:anywhere}.groupTitle small{font-weight:400}.row{padding:18px;background:#19191fee;border:1px solid #38363f;border-radius:16px;margin:10px 0;gap:18px}.thumb{display:flex;align-items:center;min-width:144px}.thumb img{position:static;width:64px;height:76px;border-radius:10px;object-fit:cover;margin-right:-20px;border:2px solid #19191f}.row strong{font-size:20px;display:block;overflow-wrap:anywhere}.row small{display:block;overflow-wrap:anywhere}.row .desc{flex:1;min-width:120px}.score{width:150px;font-weight:bold}.score .bar{margin-bottom:4px}.row .tools{margin:0;gap:8px}.row .tools button{padding:10px 12px}dialog{width:min(460px,95vw);padding:24px}dialog::backdrop{background:#05040aca}dialog h2{position:static;font-size:24px}dialog label{display:block;margin-top:14px}dialog input{display:block;margin-top:6px;width:100%}dialog p{margin-top:12px;font-size:14px}dialog .tools{margin:20px 0 0;justify-content:flex-end}#warning{color:#ff9976}.note{padding:24px;background:#19191f;border-radius:14px}#filter{max-width:100%}#short{max-width:640px;padding:25px;border-radius:18px;background:#19191f}#short strong{font-size:34px}@media(max-width:980px){.row{flex-wrap:wrap}.row .tools{width:100%}.score{width:115px}}@media(max-width:600px){.row .desc,.score{flex-basis:100%}.row{gap:12px}#dashboard header .primary{margin-top:16px}.tools input,.tools select{width:100%}.thumb img{width:72px;margin-right:0;margin-left:0}.thumb{gap:6px}}</style><div class="ks-bg" aria-hidden="true"><div class="ks-bg-capa"></div><div class="ks-bg-capa"></div><div class="ks-bg-capa"></div><div class="ks-bg-capa"></div><div class="veil"></div></div><script defer src="https://ks-bravo.com/javascripts/parallax.js"></script>
 <nav><a href="https://ks-bravo.com/"><img class="brand" src="https://ks-bravo.com/img/logo.webp" alt="">KSBravo</a><button id=logout hidden>Sign out</button></nav>
-<main><div id=gate><div><div class=tag>Garry’s Mod</div><h1>Client gallery</h1><p>Sign in with the Google account you shared with KSBravo to see your packs and follow each character’s progress.</p><div id=google></div><div role=status id=message>Loading Google sign-in…</div><small>We check your verified Google email for access and display your first name when available. Your session ends when you sign out or close this tab.</small></div><img src="/img/mascota-500.webp" alt="KSBravo mascot"></div>
-<div id=gallery hidden><header><div><div class=tag id=client dir=auto style="text-transform:none;overflow-wrap:anywhere"></div><h1 id=title></h1><p>Garry’s Mod · Character production</p></div><aside><div class=line><span>Overall progress</span><strong id=pct></strong></div><div class=bar><i id=fill></i></div><p id=count></p></aside></header>
-<div id=cards></div><footer><span id=date></span><small id=sync></small></footer></div></main>
+<main><div id=gate><div><div class=tag>Garry’s Mod</div><h1>Client gallery</h1><p>Sign in with your authorized Google account to view your packs and follow production.</p><div id=google></div><div role=status id=message>Loading Google sign-in…</div><small>We check your verified Google email for access and display your first name when available. Your session ends when you sign out or close this tab.</small></div><img src="/img/mascota-500.webp" alt="KSBravo mascot"></div>
+<div id="dashboard" hidden>
+<header><div><div class=tag id=role></div><h1 id=heading></h1><p id=caption></p></div><button class=primary id=newpack>Nuevo pack</button></header>
+<div class=tools><input type=search id=search placeholder="Buscar cliente o pack" aria-label="Buscar cliente o pack"><select id=filter aria-label="Estado"><option value="">Todos los estados</option><option value=draft>Privados</option><option value=wip>En producción</option><option value=done>Completos</option><option value=archive>Archivados</option></select></div>
+<div id=results></div><footer><span id=summary></span><span id=live></span></footer></div>
+<dialog id=editor><form id=packform><h2 id=editing></h2>
+<label>Cliente<input id=who required maxlength=100 list=clients></label><datalist id=clients></datalist>
+<label>Nombre del pack<input id=what required maxlength=180></label>
+<label>Progreso (%)<input id=pc type=number min=0 max=100 required></label>
+<label>Cuenta de Google del cliente<input type=email id=mail maxlength=254 placeholder="Vacío para mantenerlo privado" autocomplete=off></label>
+<p>Al guardar con un correo, esa cuenta podrá ver este pack. Dejalo vacío para quitar el acceso.</p>
+<p id=warning role=alert></p><div class=tools><button type=button id=cancel>Cancelar</button><button class=primary id=submit>Guardar</button></div></form></dialog>
+<button class=back id=back hidden>Mis packs</button><div id=gallery hidden><header><div><div class=tag id=client dir=auto style="text-transform:none;overflow-wrap:anywhere"></div><h1 id=title></h1><p>Garry’s Mod · Character production</p></div><aside><div class=line><span>Overall progress</span><strong id=pct></strong></div><div class=bar><i id=fill></i></div><p id=count></p></aside></header>
+<div id=short hidden></div><div id=cards></div><footer><span id=date></span><small id=sync></small></footer></div></main>
 <script>
 const groups=[["Model & materials","Reference artwork","3D model","Blender scene","Body mesh","Surface textures"],["Rig & physics","Skeleton","Skin weights","Camera attachment","Collision mesh","Ragdoll joints"],["Animation","Idle loop","Walk and run","Jump and landing","Attack animations","Look and lean poses"],["Game build","Source model","Vertex data","Mesh indices","Physics file","Material bindings"],["Gameplay","NextBot logic","Player controls","Combat behavior","Sound design","Visual effects"],["Final checks","Spawn icon","Kill icon","In-game review","Final approval","Delivery package"]],q=x=>document.querySelector(x),sum=s=>s.split('1').length-1
 let token='',art=[],names=[],timeout,prev='',busy=false
@@ -37,27 +48,121 @@ function paint(data){
  })
 }
 
+const endpoint='https://ks-bravo-horror-animals-17.bakedtoucan16.chatgpt.site/library'
+let state=null,selected='',editing=null
+const make=(tag,parent,text='',cls='')=>{const e=document.createElement(tag);e.className=cls;e.textContent=text;parent.append(e);return e}
+function button(parent,text,onclick){let e=make('button',parent,text);e.onclick=onclick;return e}
+function dashboard(){
+ const {admin,packs,client}=state
+ q('#gate').hidden=q('#gallery').hidden=q('#back').hidden=true
+ q('#dashboard').hidden=q('#logout').hidden=false
+ q('#role').textContent=admin?'KSBravo / Administración':client||'KSBravo'
+ q('#heading').textContent=admin?'Mis encargos':'My packs'
+ q('#newpack').hidden=q('#filter').hidden=!admin
+ q('#search').placeholder=admin?'Buscar cliente o pack':'Search packs'
+ q('#search').setAttribute('aria-label',q('#search').placeholder)
+ q('#logout').textContent=admin?'Cerrar sesión':'Sign out'
+ q('#live').textContent=admin?'Actualización automática':'Auto-refresh on'
+ const active=packs.filter(p=>!p.archived)
+ const clients=new Set(active.map(p=>p.customer))
+ q('#caption').textContent=admin?[clients.size===1?'1 cliente':clients.size+' clientes',active.length===1?'1 pack':active.length+' packs',active.filter(p=>!p.viewer).length+' privados'].join(' · '):'Garry’s Mod'
+ const term=q('#search').value.trim().toLowerCase(),filter=q('#filter').value
+ const matches=packs.filter(p=>([p.customer,p.name].join(' ').toLowerCase().includes(term))&&(filter==='archive'?p.archived:!p.archived&&(!filter||filter==='draft'&&!p.viewer||filter==='done'&&p.percent===100||filter==='wip'&&p.percent<100)))
+ const results=q('#results');results.replaceChildren()
+ const map=new Map()
+ for(const p of matches){const key=p.customer||'';if(!map.has(key))map.set(key,[]);map.get(key).push(p)}
+ for(const customer of [...map.keys()].sort((a,b)=>a.localeCompare(b))){
+ const list=map.get(customer)
+ if(admin){const group=make('div',results,customer,'groupTitle');make('small',group,list.length===1?'1 pack':list.length+' packs')}
+ for(const p of list){
+ const row=make('div',results,'','row')
+ if(p.id==='ham'&&art.length){const thumb=make('div',row,'','thumb');for(const pic of art){const im=make('img',thumb);im.src='data:image/png;base64,'+pic;im.alt=''}}
+ const title=make('div',row,'','desc');make('strong',title,p.name)
+ make('small',title,admin?(p.archived?'Archivado':p.viewer?'Compartido con '+p.viewer:'Privado · Solo vos'):(p.percent===100?'Complete':'In production'))
+ const score=make('div',row,p.percent+'%','score');make('i',make('div',score,'','bar')).style.width=p.percent+'%'
+ const tools=make('div',row,'','tools')
+ if(!p.archived)button(tools,admin?'Ver como cliente':'View pack',()=>{selected=p.id;view();window.scrollTo(0,0)})
+ if(admin&&p.id!=='ham'){
+ if(!p.archived)button(tools,'Editar',()=>edit(p))
+ button(tools,p.archived?'Restaurar':'Archivar',async()=>{if(!p.archived&&!confirm('¿Archivar este pack y quitar el acceso del cliente?'))return;try{await save({...p,viewer:'',archived:!p.archived})}catch(e){alert(e.message)}})
+ }
+ }
+ }
+ if(!matches.length)make('p',results,admin?'No hay packs para este filtro.':'No packs found.','note')
+ q('#summary').textContent=admin?'Nuevos encargos · Cada pack empieza como privado':matches.length+' packs'
+}
+function view(){
+ const d=state,pack=d.packs.find(p=>p.id===selected&&!p.archived)
+ if(!pack){selected='';dashboard();return}
+ q('#dashboard').hidden=q('#gate').hidden=true
+ q('#gallery').hidden=q('#logout').hidden=false
+ q('#back').hidden=!d.admin&&d.packs.length===1
+ q('#back').textContent=d.admin?'Volver a mis encargos':'My packs'
+ q('#client').textContent=!d.admin&&d.client?d.client+' / My packs':'My packs'
+ q('#title').textContent=pack.name
+ q('#logout').textContent='Sign out'
+ q('#sync').textContent='Auto-refresh on'
+ q('#short').hidden=!!pack.rows;q('#cards').hidden=!pack.rows
+ if(pack.rows){names=pack.names;paint(pack)}
+ else{
+ q('#pct').textContent=pack.percent+'%';q('#fill').style.width=pack.percent+'%';q('#count').textContent=pack.percent===100?'Complete':'In production'
+ q('#short').textContent=pack.percent===100?'Your pack is complete.':'Your pack is in production. Progress updates appear here automatically.'
+ q('#date').textContent='Last update · '+new Date(pack.changed).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'})
+ }
+}
+q('#back').onclick=()=>{selected='';dashboard();window.scrollTo(0,0)}
+q('#search').oninput=q('#filter').onchange=()=>dashboard()
+function edit(p){
+ editing=p||null
+ q('#editing').textContent=p?'Editar pack':'Nuevo pack'
+ q('#warning').textContent=''
+ q('#clients').replaceChildren()
+ for(const c of new Set(state.packs.map(x=>x.customer)))make('option',q('#clients')).value=c
+ q('#who').value=p?.customer||'';q('#what').value=p?.name||'';q('#pc').value=p?.percent||0;q('#mail').value=p?.viewer||''
+ q('#editor').showModal()
+}
+q('#newpack').onclick=()=>edit()
+q('#cancel').onclick=()=>q('#editor').close()
+async function save(data){
+ const session=token
+ const r=await fetch(endpoint+'?save=1',{method:'POST',cache:'no-store',credentials:'omit',redirect:'error',headers:{Authorization:'Bearer '+session,'Content-Type':'application/json'},body:JSON.stringify(data)})
+ if(session!==token)return
+ if(!r.ok)throw Error(r.status===409?'El pack cambió. Cerrá y volvé a editar.':'No se pudo guardar. Revisá los datos o iniciá sesión de nuevo.')
+ q('#editor').close();q('#search').value='';q('#filter').value='';await refresh()
+}
+q('#packform').onsubmit=async ev=>{
+ ev.preventDefault()
+ const viewer=q('#mail').value.trim().toLowerCase()
+ if(viewer&&viewer!==editing?.viewer&&!confirm('¿Dar acceso a '+viewer+' para '+q('#what').value+'?'))return
+ q('#submit').disabled=true
+ try{await save({id:editing?.id,changed:editing?.changed,customer:q('#who').value.trim(),name:q('#what').value.trim(),percent:Number(q('#pc').value),viewer})}catch(e){q('#warning').textContent=e.message}finally{q('#submit').disabled=false}
+}
 function clearSession(message=''){
  token='';names=[];art=[];prev='';clearTimeout(timeout)
+ selected='';state=null;editing=null;q('#editor').close();q('#packform').reset();q('#clients').replaceChildren();q('#results').replaceChildren()
+ q('#filter').value=q('#search').value=''
  q('#cards').replaceChildren();q('#client').textContent='';q('#title').textContent=''
- q('#gallery').hidden=q('#logout').hidden=true;q('#gate').hidden=false;q('#message').textContent=message
+ q('#dashboard').hidden=q('#back').hidden=q('#gallery').hidden=q('#logout').hidden=true;q('#gate').hidden=false;q('#message').textContent=message
 }
 async function refresh(){
  if(!token||busy)return
  busy=true;let session=token
  try{
- const r=await fetch('https://ks-bravo-horror-animals-17.bakedtoucan16.chatgpt.site/library'+(art.length?'':'?art=1'),{method:'POST',cache:'no-store',credentials:'omit',redirect:'error',headers:{Authorization:'Bearer '+session}})
+ const r=await fetch(endpoint+(art.length?'':'?art=1'),{method:'POST',cache:'no-store',credentials:'omit',redirect:'error',headers:{Authorization:'Bearer '+session}})
  if(session!==token)return
  if([401,403].includes(r.status)){clearSession('Access denied. Sign in with the Google account linked to your packs.');return}
  if(!r.ok)throw Error()
  const d=await r.json()
  if(session!==token)return
- const pack=d.packs[0]
  clearTimeout(timeout);timeout=setTimeout(()=>clearSession('Session expired. Please sign in again.'),Math.max(0,d.expires*1000-Date.now()))
- q('#client').textContent=d.client ? d.client+' / My packs' : 'My packs';q('#title').textContent=pack.name
- names=pack.names;if(pack.art)art=pack.art
- paint(pack);q('#gate').hidden=true;q('#gallery').hidden=q('#logout').hidden=false;q('#sync').textContent='Auto-refresh on'
- }catch{if(!art.length)clearSession('Could not load your gallery. Please try again.');else q('#sync').textContent='Reconnecting…'}
+ const ham=d.packs.find(p=>p.id==='ham')
+ if(ham?.art)art=ham.art
+ if(!d.admin&&d.packs.length===1)selected=d.packs[0].id
+ const changed=!state||JSON.stringify(d.packs.map(p=>[p.id,p.changed]))!==JSON.stringify(state.packs.map(p=>[p.id,p.changed]))
+ state=d
+ if(changed)view()
+ q('#live').textContent=d.admin?'Actualización automática':'Auto-refresh on';q('#sync').textContent='Auto-refresh on'
+ }catch{if(!state)clearSession('Could not load your gallery. Please try again.');else q('#live').textContent=q('#sync').textContent='Reconnecting…'}
  finally{busy=false}
 }
 function googleReady(){
@@ -69,3 +174,5 @@ q('#logout').onclick=()=>{clearSession();google.accounts.id.disableAutoSelect()}
 setInterval(()=>{if(!document.hidden)refresh()},30000)
 window.addEventListener('pagehide',()=>clearSession())
 </script><script src="https://accounts.google.com/gsi/client?hl=en" async onload="googleReady()" onerror="q('#message').textContent='Google sign-in is unavailable. Reload the page to try again.'"></script></html>
+
+
