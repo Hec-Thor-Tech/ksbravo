@@ -21,6 +21,7 @@ theme:
 
 nav:
   - Home: index.md
+  - SBHBase Guide: sbhbase.md
   - Work in Progress: progress.md
   - Commissions: commissions.md
   - Work: work.md
@@ -38,6 +39,7 @@ plugins:
           name: Español
           nav_translations:
             Home: Inicio
+            SBHBase Guide: Guía de SBHBase
             Work in Progress: Trabajo en Progreso
             Commissions: Encargos
             Work: Trabajos

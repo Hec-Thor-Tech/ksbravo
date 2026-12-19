@@ -502,3 +502,26 @@ body { background: none; }
 .ks-nb2d-estado { min-height: 1.4em; font-weight: 600; margin: 10px 0 0; }
 .ks-nb2d-estado.mal { color: #ff8a7a; }
 .ks-nb2d-estado.bien { color: #7ddc8a; }
+
+/* Guia de SBHBase: la tira de la portada (el cartel del juego manda a la gente
+   a ks-bravo.com, asi que tiene que verse apenas se abre) y el recuadro de
+   arranque rapido de la guia. */
+.md-typeset a.ks-guia-tira {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap;
+  padding: 12px 18px; margin: 8px 0 16px;
+  background: var(--ks-orange-soft); border: 1px solid var(--ks-orange); border-radius: 10px;
+  color: var(--md-typeset-color); text-decoration: none;
+  transition: background .18s ease;
+}
+.md-typeset a.ks-guia-tira:hover, .md-typeset a.ks-guia-tira:focus-visible { background: rgba(255, 90, 31, .26); }
+.ks-guia-tira b { color: #fff; }
+.ks-guia-ir {
+  flex: 0 0 auto; padding: 6px 14px; border-radius: 6px;
+  background: var(--ks-orange-btn); color: #fff; font-weight: 600;
+}
+.ks-guia-rapida {
+  padding: 14px 20px 6px; margin: 16px 0 24px;
+  background: var(--ks-panel); border: 1px solid var(--ks-border);
+  border-left: 3px solid var(--ks-orange); border-radius: 10px;
+}
+.md-typeset .ks-guia-rapida > p { margin: 0; color: #fff; font-size: 1.1em; }

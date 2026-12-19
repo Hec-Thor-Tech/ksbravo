@@ -3,6 +3,8 @@ title: KSBravo - Custom nextbots, NPCs and tools for Garry's Mod and s&box
 description: KSBravo makes custom nextbots, NPCs, player models and server tools for Garry's Mod and s&box. Dozens of Steam Workshop releases.
 ---
 
+<div><a class="ks-guia-tira" href="sbhbase/"><span><b>Playing SBHBase on s&amp;box?</b> Learn the menus, the keys and how to control a nextbot.</span><span class="ks-guia-ir">Open the guide</span></a></div>
+
 <div class="ks-hero" markdown>
 <div class="ks-hero-text" markdown>
 # KSBravo
