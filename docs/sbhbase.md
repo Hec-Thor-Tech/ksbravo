@@ -9,9 +9,13 @@ SBHBase is our nextbot base for s&box. In the game you can spawn nextbots, contr
 
 ## Get the game
 
-The game is called **SBH Sandbox** and it is on the Steam Workshop for s&box. Subscribe to it on Steam, then open it in s&box. You need s&box installed.
+The game is called **SBH Sandbox** and it is on the Steam Workshop for s&box. Subscribe to it on Steam and open s&box. Click **Library**, at the bottom left, and choose **SBH Sandbox**. You need s&box installed.
 
 <a class="ks-btn" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861431297" target="_blank" rel="noopener">Subscribe on Steam</a>
+
+![Library button at the bottom left of the s&box start screen](img/sbhbase-inicio.webp){ width="680" height="622" loading=lazy }
+
+![SBH Sandbox in the s&box Library](img/sbhbase-library.webp){ width="680" height="465" loading=lazy }
 
 <div class="ks-guia-rapida" markdown>
 **Start here**

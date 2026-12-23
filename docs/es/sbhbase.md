@@ -9,9 +9,13 @@ SBHBase es nuestra base de nextbots para s&box. En el juego podés sacar nextbot
 
 ## Conseguí el juego
 
-El juego se llama **SBH Sandbox** y está en el Workshop de Steam para s&box. Suscribite en Steam y después abrilo en s&box. Necesitás tener s&box instalado.
+El juego se llama **SBH Sandbox** y está en el Workshop de Steam para s&box. Suscribite en Steam y abrí s&box. Hacé clic en **Library** (la librería), abajo a la izquierda, y elegí **SBH Sandbox**. Necesitás tener s&box instalado.
 
 <a class="ks-btn" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861431297" target="_blank" rel="noopener">Suscribirse en Steam</a>
+
+![Botón Library abajo a la izquierda en la pantalla de inicio de s&box](../img/sbhbase-inicio.webp){ width="680" height="622" loading=lazy }
+
+![SBH Sandbox en la Library de s&box](../img/sbhbase-library.webp){ width="680" height="465" loading=lazy }
 
 <div class="ks-guia-rapida" markdown>
 **Empezá por acá**
