@@ -88,7 +88,7 @@ Below them you will find the normal s&box options, such as **Ignite** and **Dele
 | <kbd>Q</kbd> (hold) | Open the spawn menu |
 | <kbd>C</kbd> (hold) | Open the C menu |
 | Middle mouse button | Possess the nextbot you are looking at |
-| <kbd>O</kbd> | Turn the AI of all nextbots off or on |
+| <kbd>O</kbd> | Turn the AI of all nextbots off or on (host or admins only) |
 | <kbd>I</kbd> (tap) | Freeze or unfreeze the nextbot you are looking at. A frozen nextbot has a light blue outline |
 | <kbd>I</kbd> (hold 3 seconds) | Unfreeze all of them |
 | <kbd>G</kbd> | Put every nextbot on your screen in a squad |

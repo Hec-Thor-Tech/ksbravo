@@ -90,7 +90,7 @@ Más abajo están las opciones normales de s&box, como **Ignite** (prender fuego
 | <kbd>Q</kbd> (mantener) | Abrir el menú para sacar cosas |
 | <kbd>C</kbd> (mantener) | Abrir el menú C |
 | Rueda del mouse | Poseer al nextbot que estás mirando |
-| <kbd>O</kbd> | Apagar o prender la IA de todos los nextbots |
+| <kbd>O</kbd> | Apagar o prender la IA de todos los nextbots (solo el anfitrión o los admins) |
 | <kbd>I</kbd> (un toque) | Congelar o descongelar al nextbot que estás mirando. Congelado tiene un contorno celeste |
 | <kbd>I</kbd> (mantener 3 segundos) | Descongelar a todos |
 | <kbd>G</kbd> | Meter en un escuadrón a todos los nextbots que ves en pantalla |
