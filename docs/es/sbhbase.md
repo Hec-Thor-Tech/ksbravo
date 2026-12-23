@@ -7,6 +7,12 @@ description: Cómo jugar con SBHBase en s&box. Sacá nextbots, poseelos, usá lo
 
 SBHBase es nuestra base de nextbots para s&box. En el juego podés sacar nextbots, manejarlos vos, cambiar cómo se comportan y hacerlos pelear entre ellos. Esta página explica cómo funciona.
 
+## Conseguí el juego
+
+El juego se llama **SBH Sandbox** y está en el Workshop de Steam para s&box. Suscribite en Steam y después abrilo en s&box. Necesitás tener s&box instalado.
+
+<a class="ks-btn" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861431297" target="_blank" rel="noopener">Suscribirse en Steam</a>
+
 <div class="ks-guia-rapida" markdown>
 **Empezá por acá**
 

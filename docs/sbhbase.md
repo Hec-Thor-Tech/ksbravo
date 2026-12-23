@@ -7,6 +7,12 @@ description: How to play with SBHBase in s&box. Spawn nextbots, possess them, us
 
 SBHBase is our nextbot base for s&box. In the game you can spawn nextbots, control them yourself, change how they behave and make them fight each other. This page explains how it works.
 
+## Get the game
+
+The game is called **SBH Sandbox** and it is on the Steam Workshop for s&box. Subscribe to it on Steam, then open it in s&box. You need s&box installed.
+
+<a class="ks-btn" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861431297" target="_blank" rel="noopener">Subscribe on Steam</a>
+
 <div class="ks-guia-rapida" markdown>
 **Start here**
 
